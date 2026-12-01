@@ -55,7 +55,7 @@ export const siteConfig: SiteConfig = {
     { name: 'GitHub', href: 'https://github.com', icon: 'github' }
   ],
   stats: {
-    articlesCountText: '58+',
+    articlesCountText: '59+',
     topicsCountText: '8'
   }
 };
